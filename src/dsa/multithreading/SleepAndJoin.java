@@ -21,7 +21,7 @@ public class SleepAndJoin implements Runnable{
 
         SleepAndJoin s1 = new SleepAndJoin();
         Thread t1 = new Thread(s1);
-        Thread.sleep(2000);
+        Thread.sleep(3000);
         t1.start();
     }
 }
